@@ -1,0 +1,54 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vendor/proprietary files - NEVER COMMIT THESE
+*.apk
+*.aar
+*.jar
+*.bin
+*.img
+*.fw
+*.fw.bin
+*.dump
+*.raw
+*.hex
+*.elf
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.whl
+
+# Local config/secrets
+.env
+.env.local
+*.log
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Type checking
+.mypy_cache/
+.pyre/
